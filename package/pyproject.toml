@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "crewai-suprsonic"
+version = "0.1.0"
+description = "Suprsonic CrewAI BaseTool suite: web search, Google Maps, scraping, deep research, B2B email & company enrichment, audio/video transcription, TTS, and AI images on one API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Suprsonic", email = "support@suprsonic.ai" }]
+keywords = ["crewai", "suprsonic", "ai-agents", "web-search", "scraping", "tts", "transcription", "enrichment"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["suprsonic>=0.3.7", "pydantic>=2.0"]
+
+[project.optional-dependencies]
+crewai = ["crewai>=0.80"]
+
+[project.urls]
+Homepage = "https://suprsonic.ai/integrations/crewai?utm_source=pypi&utm_medium=crewai"
+Documentation = "https://github.com/founden-bot/crewai-suprsonic-cookbook-cookbook#readme"
+Source = "https://github.com/founden-bot/crewai-suprsonic-cookbook-cookbook"
+Issues = "https://github.com/founden-bot/crewai-suprsonic-cookbook-cookbook/issues"
+Pricing = "https://suprsonic.ai/get-api-key?buy_pack=pro_99&utm_source=pypi&utm_medium=crewai"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/crewai_suprsonic"]
