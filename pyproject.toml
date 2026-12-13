@@ -1,0 +1,11 @@
+[project]
+name = "crewai-suprsonic-cookbook"
+version = "0.1.0"
+description = "CrewAI tools and starter crews powered by one Suprsonic API key"
+requires-python = ">=3.10"
+dependencies = [
+    "crewai>=0.100.0",
+    "pydantic>=2.7.0",
+    "httpx>=0.27.0",
+    "suprsonic>=0.3.7",
+]
