@@ -36,7 +36,7 @@ researcher = Agent(
 ## API Key & Prepaid Stripe Credit Packs
 
 Start with **25 free credits (no card required)** at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=pypi&utm_medium=crewai&utm_campaign=readme).
-Every failed API call bills **$0**, and one-time prepaid credit packs **never expire** (instant Stripe checkout with automatic invoice PDF):
+Every failed API call bills **$0**, and one-time prepaid credit packs are **valid for 12 months** (instant Stripe checkout with automatic invoice PDF):
 
 - [**Pro Pack ($99)** -- 9,000 credits (+10% bonus)](https://suprsonic.ai/get-api-key?buy_pack=pro_99&utm_source=pypi&utm_medium=crewai&utm_campaign=readme)
 - [**Growth Pack ($250)** -- 23,000 credits (+15% bonus)](https://suprsonic.ai/get-api-key?buy_pack=volume_250&utm_source=pypi&utm_medium=crewai&utm_campaign=readme)

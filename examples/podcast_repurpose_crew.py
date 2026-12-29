@@ -15,7 +15,7 @@ def run_audio_crew(audio_url: str) -> str:
     producer = Agent(
         role="Audio Content Producer",
         goal="Transcribe an episode with speaker labels and produce a 30-second spoken audio teaser",
-        backstory="Uses Suprsonic transcription and TTS on one non-expiring credit balance.",
+        backstory="Uses Suprsonic transcription and TTS on one prepaid credit balance.",
         tools=[SuprsonicTranscribeTool(), SuprsonicTTSTool()],
         verbose=True,
     )
