@@ -96,3 +96,15 @@ Test every capability interactively in the browser or drop straight into Claude 
 - **All-framework GitHub Template Repo (`v0.5.0`):** [github.com/founden-bot/suprsonic-mcp-cookbook](https://github.com/founden-bot/suprsonic-mcp-cookbook)
 - **Interactive API Playground (zero login):** [suprsonic.ai/playground](https://suprsonic.ai/playground?utm_source=github&utm_medium=cookbook)
 - **Free API key (25 credits, no card) & prepaid Stripe packs ($0 on failed calls):** $9 Starter (500 cr), $29 Dev (2,500 cr), $99 Pro (9,000 cr), **$290 Pro Annual Pass (24,000 cr)** at [suprsonic.ai/plans](https://suprsonic.ai/plans?utm_source=github&utm_medium=cookbook)
+
+## Video Download, Clipping (50 Clips / 3 Credits), Direct S3/R2 & Hosted Video MCP
+
+Your agent can also download, clip, watch, and transcribe public **YouTube, TikTok, Instagram Reels, Facebook, and X** videos on the same API key (zero cloud IP bot blocks, failed calls cost 0 credits):
+
+- **Hosted Video MCP server:** `https://suprsonic.ai/v1/mcp/video` ([Interactive Setup](https://suprsonic.ai/mcp?utm_source=github&utm_medium=cookbook&utm_campaign=crewai-cookbook))
+- **REST (`POST https://suprsonic.ai/v1/video/download`):** MP4 (3 credits), MP3/M4A (2 credits), frame-accurate clipping with `start_seconds`/`end_seconds` (**up to 50 clips from one video in 24h for 3 credits total**), and direct S3/Cloudflare R2 delivery via `upload_url`.
+- **Zero-dependency packages:** `npm install youtube-to-s3 youtube-to-r2 yt-dlp-suprsonic video-clip-suprsonic` | `pip install youtube-to-s3 yt-dlp-suprsonic llm-suprsonic`
+- **Pricing (25 free credits on signup, no card):**
+  - [Starter Pack ($9 once, 500 credits, valid 12 months)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=cookbook&utm_campaign=crewai-cookbook)
+  - [Builder Pack ($25 once, 2,000 credits, valid 12 months)](https://suprsonic.ai/get-api-key?buy_pack=builder_2000&utm_source=github&utm_medium=cookbook&utm_campaign=crewai-cookbook)
+  - [Pro Plan ($29/mo, 2,000 credits/mo, 7-day free trial)](https://suprsonic.ai/plans?plan=pro&utm_source=github&utm_medium=cookbook&utm_campaign=crewai-cookbook)
