@@ -108,3 +108,22 @@ Your agent can also download, clip, watch, and transcribe public **YouTube, TikT
   - [Starter Pack ($9 once, 500 credits, valid 12 months)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=cookbook&utm_campaign=crewai-cookbook)
   - [Builder Pack ($25 once, 2,000 credits, valid 12 months)](https://suprsonic.ai/get-api-key?buy_pack=builder_2000&utm_source=github&utm_medium=cookbook&utm_campaign=crewai-cookbook)
   - [Pro Plan ($29/mo, 2,000 credits/mo, 7-day free trial)](https://suprsonic.ai/plans?plan=pro&utm_source=github&utm_medium=cookbook&utm_campaign=crewai-cookbook)
+
+## Q1 2027 Live Production Benchmark & 5-API Starter (Search, Scrape, Enrich, Speech, Image)
+
+Measured across 100,000+ live production calls (`2026-12-02` to `2027-01-01 UTC`, independently verifiable via `curl -s https://suprsonic.ai/api/v1/reliability`; `5,257` failed calls in the last 7 days billed **`$0` / 0 credits**):
+
+| Capability | Endpoint | 30-Day Success | p50 Latency | Credits / Call | Volume Balance Rate |
+|---|---|---:|---:|---:|---|
+| Google SERP Search | `POST /v1/search` (`serp`) | 99.9% | 1,236 ms | 1 | $3 / 1,000 calls |
+| Web Scrape (Markdown) | `POST /v1/scrape` (`fast` / `standard`) | 86.5% / 85.2% | 1,975 ms / 2,047 ms | 1 / 2 | $1 / 1k or $5 / 1k |
+| Company Enrichment | `POST /v1/companies/find` | 98.8% | 6,354 ms | 2 | $10 / 1,000 calls |
+| Speech (TTS / STT) | `POST /v1/speech/synthesize` / `transcribe` | 97.4% / 96.9% | 3,179 ms / 606 ms | 2 | Credit packs / plans |
+| AI Image Generation | `POST /v1/images/generate` | 100.0% | 8,004 ms | 1 to 5 | Credit packs / plans |
+
+- **Zero-login live playground:** [suprsonic.ai/playground](https://suprsonic.ai/playground)
+- **1-click OAuth MCP install:** [Install in Cursor](https://suprsonic.ai/mcp?client=cursor) | [Install in VS Code](https://suprsonic.ai/mcp?client=vscode) | [Claude Code & Codex](https://suprsonic.ai/mcp)
+- **Prepaid Stripe packs (valid 12 months, optional Auto-Top-Up at 50 credits):** [$9 Starter Pack (500 credits)](https://suprsonic.ai/plans) | [$29 Developer Pack (2,500 credits)](https://suprsonic.ai/plans) | [Start 7-day Pro Trial ($0 today, 300 credits)](https://suprsonic.ai/app/subscription?plan=pro&sent_by=playground&screen_hint=signup)
+- **CLI balance & refill:** `npx suprsonic credits` (or `suprsonic credits` via `pip install suprsonic`)
+
+- **Runnable 5-API Q1 2027 Starter (Search + Scrape + Enrichment + Speech + Image):** [`examples/q1_five_api_pipeline.py`](examples/q1_five_api_pipeline.py)
